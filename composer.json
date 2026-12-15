@@ -75,6 +75,8 @@
         "ext-bcmath": "Compare time units with high precision",
         "voku/stringy": "A PHP string manipulation library with multibyte support."
     },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
     "repositories": [
         { "type": "vcs", "url": "https://github.com/simtabi/json-objects" }
     ],
